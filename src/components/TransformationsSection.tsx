@@ -54,7 +54,7 @@ export function TransformationsSection({
                   {story.name.split(' ')[0] === 'Ate'
                     ? 'Ate Edelyn'
                     : story.name.split(' ')[0] === 'Coach'
-                      ? 'Coach Je'
+                      ? 'Coach Jerrald'
                       : story.name.split(' ')[0] === 'Nanay'
                         ? 'Nanay Fe'
                         : 'Carla Joan'}

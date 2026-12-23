@@ -56,7 +56,7 @@ export const PRICING_PLANS: PricingPlan[] = [
     priceFormatted: '₱100',
     period: 'per session',
     tier: 'pass',
-    shortDesc: 'Try the floor, meet Coach Je, and feel the #SPFFamily vibe.',
+    shortDesc: 'Try the floor, meet Coach Jerrald, and feel the #SPFFamily vibe.',
     features: ['Full gym floor access', 'Functional & turf zone', 'No commitment'],
   },
   {
@@ -159,7 +159,7 @@ export const PRICING_PLANS: PricingPlan[] = [
     savings: 'Direct with Coach Jerrald',
     shortDesc: 'Structured natural body transformation with macro monitoring, form mastery, and strict accountability.',
     features: [
-      'Dedicated 1-on-1 sessions with Coach Je',
+      'Dedicated 1-on-1 sessions with Coach Jerrald',
       'Custom carb-cycle & macro nutrition plan',
       'Proper progression & rehab-safe form',
       'Weekly progress check-ins & accountability',
@@ -178,7 +178,7 @@ export const PRICING_PLANS: PricingPlan[] = [
     shortDesc: 'Consistency lang! Build lasting strength and visible recomp with a full bonus month included.',
     features: [
       '6 months + 1 month FREE (7 months total)',
-      'Dedicated 1-on-1 coaching with Coach Je',
+      'Dedicated 1-on-1 coaching with Coach Jerrald',
       'Updated macro & carb-cycle adjustments',
       'Bi-weekly body recomp & strength tracking',
     ],
@@ -195,7 +195,7 @@ export const PRICING_PLANS: PricingPlan[] = [
     shortDesc: 'Complete lifestyle and physique overhaul backed by 3 full bonus months of direct coaching.',
     features: [
       '12 months + 3 months FREE (15 months total)',
-      'Full-year 1-on-1 coaching with Coach Je',
+      'Full-year 1-on-1 coaching with Coach Jerrald',
       'Phase-by-phase cut, bulk & maintenance plans',
       'Priority scheduling & direct accountability',
     ],
@@ -204,12 +204,12 @@ export const PRICING_PLANS: PricingPlan[] = [
 
 export const COACH_INFO = {
   name: 'Jerrald Matanguihan',
-  nickname: 'Coach Je',
+  nickname: 'Coach Jerrald',
   role: 'Founder & Head Coach',
   experience: 'Almost 13 Years in the Fitness Industry',
   quote:
     'As a Personal Trainer, my goal is to do a 1-on-1 coaching program and teach you the way to improve yourself along your journey.',
-  bio: 'Leading by example in Downtown Lemery, Coach Je combines almost 13 years of hands-on coaching with evidence-based programming and natural nutrition — no fat burners, no magic pills, just sustainable discipline.',
+  bio: 'Leading by example in Downtown Lemery, Coach Jerrald combines almost 13 years of hands-on coaching with evidence-based programming and natural nutrition — no fat burners, no magic pills, just sustainable discipline.',
   certifications: [
     'Certified Personal Trainer (CPT)',
     'Certified Fitness Coach',
@@ -270,7 +270,7 @@ export const TRANSFORMATIONS: TransformationStory[] = [
     deltaLabel: '-28.0 kg',
     headline: 'A coach who lives the discipline he teaches every day.',
     summary:
-      'Over 90 relentless days, Coach Je transformed from 105 kg down to 77 kg while prepping for the 2027 competition stage — proving that the SPF coaching protocol delivers under real-world pressure.',
+      'Over 90 relentless days, Coach Jerrald transformed from 105 kg down to 77 kg while prepping for the 2027 competition stage — proving that the SPF coaching protocol delivers under real-world pressure.',
     methodPoints: [
       'Structured 90-day body recomp block',
       'Carb-cycling & modified diet protocol',
@@ -278,7 +278,7 @@ export const TRANSFORMATIONS: TransformationStory[] = [
     ],
     image: '/images/transform-jerrald-real.png',
     imageAlt: 'Coach Jerrald Matanguihan real before and after transformation collage showing 105 kg to 82 kg progress',
-    photoNote: 'Progress collage from Coach Je’s Facebook (105 kg → 82 kg milestone during the 90-day cut to 77 kg).',
+    photoNote: 'Progress collage from Coach Jerrald’s Facebook (105 kg → 82 kg milestone during the 90-day cut to 77 kg).',
   },
   {
     id: 'nanay-fe',
@@ -424,7 +424,7 @@ export const RECOMMENDER_STYLES: { id: RecommenderStyleId; label: string; desc: 
   {
     id: 'coached',
     label: '1-on-1 Coached Program',
-    desc: 'Work directly with Coach Je for custom macros, form & accountability.',
+    desc: 'Work directly with Coach Jerrald for custom macros, form & accountability.',
   },
 ];
 
@@ -445,7 +445,7 @@ export function getRecommendation(
         planId: 'pt-3-months',
         programTitle: '16-Week Style Body Recomp & Carb Cycling',
         whyItFits:
-          'Direct 1-on-1 coaching with macro monitoring — the exact natural system behind Ate Edelyn’s 19.7 kg drop and Coach Je’s 90-day transformation.',
+          'Direct 1-on-1 coaching with macro monitoring — the exact natural system behind Ate Edelyn’s 19.7 kg drop and Coach Jerrald’s 90-day transformation.',
         bonusNote: 'Zero fat burners required. Pure discipline & coached accountability.',
       },
       muscle: {
@@ -459,7 +459,7 @@ export function getRecommendation(
         planId: 'pt-3-months',
         programTitle: 'Proper Basic Fitness Programming (1-on-1)',
         whyItFits:
-          'Skip the guesswork and injury risk. Master every compound lift, breathing cue, and workout habit under Coach Je’s watchful eye.',
+          'Skip the guesswork and injury risk. Master every compound lift, breathing cue, and workout habit under Coach Jerrald’s watchful eye.',
         bonusNote: 'Walk out after 3 months with lifelong training confidence.',
       },
       senior: {

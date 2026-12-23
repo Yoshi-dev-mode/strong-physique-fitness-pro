@@ -93,7 +93,7 @@ export function InquiryAndLocationSection({
             Start Your First Session
           </h2>
           <p className="mt-3 text-sm sm:text-base text-[#B5AA96] leading-relaxed">
-            Pick your plan and preferred schedule. We’ll prepare your message so you can send it straight to Coach Je on Facebook Messenger — or call us directly.
+            Pick your plan and preferred schedule. We’ll prepare your message so you can send it straight to Coach Jerrald on Facebook Messenger — or call us directly.
           </p>
 
           <form

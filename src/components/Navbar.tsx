@@ -9,7 +9,7 @@ interface NavbarProps {
 const NAV_LINKS = [
   { label: 'Programs', href: '#recommender' },
   { label: 'Transformations', href: '#transformations' },
-  { label: 'Coach Je', href: '#coach' },
+  { label: 'Coach Jerrald', href: '#coach' },
   { label: 'Rates', href: '#rates' },
   { label: 'Location', href: '#visit' },
 ];
