@@ -17,7 +17,7 @@ export function HeroSection({ onSelectPlanAndScroll }: HeroSectionProps) {
   return (
     <section
       id="top"
-      className="relative min-h-[100svh] flex flex-col justify-between pt-28 sm:pt-32 bg-[#070707] overflow-hidden"
+      className="relative min-h-[100svh] flex flex-col justify-between pt-36 sm:pt-40 bg-[#070707] overflow-hidden"
     >
       {/* Full-bleed real Strong Physique Fitness Gym interior photograph */}
       <div className="absolute inset-0 pointer-events-none">

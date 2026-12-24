@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Menu, X } from 'lucide-react';
 import { GYM_INFO } from '../data/gymData';
+import { PREVIEW_EXPIRY_ENABLED } from '../config/previewExpiry';
 
 interface NavbarProps {
   onSelectPlanAndScroll: (planId: string, goalLabel?: string) => void;
@@ -27,7 +28,7 @@ export function Navbar({ onSelectPlanAndScroll }: NavbarProps) {
 
   return (
     <header
-      className={`fixed top-0 inset-x-0 z-50 transition-colors duration-300 ${
+      className={`fixed ${PREVIEW_EXPIRY_ENABLED ? 'top-10' : 'top-0'} inset-x-0 z-50 transition-colors duration-300 ${
         scrolled
           ? 'bg-[#070707]/95 backdrop-blur-md border-b border-[#D4A843]/25'
           : 'bg-gradient-to-b from-[#070707]/90 via-[#070707]/55 to-transparent border-b border-transparent'

@@ -33,12 +33,12 @@ html {
   color: #F5EFE0;
   font-family: var(--font-sans);
   caret-color: #F2D27A;
-  scroll-padding-top: 96px;
+  scroll-padding-top: 136px;
 }
 
 section[id],
 div[id="inquiry"] {
-  scroll-margin-top: 96px;
+  scroll-margin-top: 136px;
 }
 
 body {
