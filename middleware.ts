@@ -3,8 +3,8 @@ import { next } from '@vercel/functions';
 // Single toggle: flip to false once Coach Jerrald activates/pays for the website.
 const PREVIEW_EXPIRY_ENABLED = true;
 
-// 5-day preview window ending December 29, 2026 at 8:21 AM PHT (UTC+08:00).
-const PREVIEW_EXPIRES_AT_MS = Date.parse('2026-12-29T08:21:00+08:00');
+// Preview window extended +6 days, ending January 4, 2027 at 8:21 AM PHT (UTC+08:00).
+const PREVIEW_EXPIRES_AT_MS = Date.parse('2027-01-04T08:21:00+08:00');
 
 const EXPIRED_HTML = `<!doctype html>
 <html lang="en">
@@ -79,8 +79,8 @@ const EXPIRED_HTML = `<!doctype html>
         </svg>
       </div>
       <h1>This Website Preview Has Expired</h1>
-      <p>The 5-day private preview window for Strong Physique Fitness Pro has ended. This link is no longer available until activated.</p>
-      <div class="meta">Expired December 29, 2026 &bull; 8:21 AM PHT</div>
+      <p>The private preview window for Strong Physique Fitness Pro has ended. This link is no longer available until activated.</p>
+      <div class="meta">Expired January 4, 2027 &bull; 8:21 AM PHT</div>
     </main>
   </body>
 </html>`;

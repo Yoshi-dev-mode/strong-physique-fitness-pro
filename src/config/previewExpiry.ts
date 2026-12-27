@@ -1,8 +1,8 @@
 // Single toggle: flip to false once Coach Jerrald activates/pays for the website.
 export const PREVIEW_EXPIRY_ENABLED = true;
 
-// 5-day preview window ending December 29, 2026 at 8:21 AM PHT (UTC+08:00).
-export const PREVIEW_EXPIRES_AT_ISO = '2026-12-29T08:21:00+08:00';
+// Preview window extended +6 days, ending January 4, 2027 at 8:21 AM PHT (UTC+08:00).
+export const PREVIEW_EXPIRES_AT_ISO = '2027-01-04T08:21:00+08:00';
 export const PREVIEW_EXPIRES_AT_MS = Date.parse(PREVIEW_EXPIRES_AT_ISO);
 
 export interface RemainingTime {

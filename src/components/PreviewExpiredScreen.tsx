@@ -19,12 +19,12 @@ export function PreviewExpiredScreen() {
         </h1>
 
         <p className="mt-4 text-sm sm:text-base text-[#B5AA96] leading-relaxed">
-          The 5-day private preview window for Strong Physique Fitness Pro has
+          The private preview window for Strong Physique Fitness Pro has
           ended. This link is no longer available until activated.
         </p>
 
         <p className="mt-6 pt-5 border-t border-[#D4A843]/15 text-xs uppercase tracking-[0.12em] text-[#8E8472]">
-          Expired December 29, 2026 • 8:21 AM PHT
+          Expired January 4, 2027 • 8:21 AM PHT
         </p>
       </div>
     </main>
